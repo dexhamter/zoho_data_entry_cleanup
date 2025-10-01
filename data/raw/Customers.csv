@@ -1,0 +1,51 @@
+Customer_ID, First_Name, Last_Name, Company        , Email                     , Phone         , Billing_Address                  , GSTIN
+CUST-3014  , Amith     , Doe      , Urban Optics   , no-at-symbol.com          ,               , "231 market road, delhi"         , 69ABCDE2924F1Z3
+CUST-1034  , Jon       , Dubois   , OptiWorld      , jon.dubois@example.com    , N/A           , "106, MG Road, lyon"             , 46ABCDE8690F1Z8
+CUST-1011  , Priyanka  , Leroy    , OptiWorld      , priyanka.leroy@example.com, +33 313814138 , "26, MG Road, Mumbai"            , 70ABCDE2193F1Z8
+CUST-1018  , Rhaul     , Iyer     , BrightEyes Ltd , rhaul.iyer@example.com    , +33 549920675 , "500, Rue Victor Hugo, bengaluru", 65ABCDE8956F1Z1
+CUST-2022  , Mari      , Smyth    , ClearSight SARL, marié.smyth@example.com   , +91-6294713656, "773, mg road, mumbai"           , 
+CUST-1031  , Rhaul     , Leroy    , Urban Optics   , rhaul.leroy@example.com   ,               , "436, Market St, Bengaluru"      , 99ABCDE8434F1Z5
+CUST-2010  , Sara      , Guptha   , BrightEyes Ltd , sara.guptha@example.com   ,               , "813, rue victor hugo, delhi"    , 
+CUST-1033  , Jaine     , Aiyer    , SunStyle Co    , jaine.aiyer@example.com   ,               , "184, Market St, Delhi"          , 
+CUST-1025  , Noa       , Iyer     , VisionHub      , noa.iyer@example.com      , +91-9419769846, "356, Ring Rd, Bengaluru"        , 
+CUST-2036  , Ani       , Iyer     , ClearSight SARL, anil.iyer@example.com     , +33 191462297 , "122, RING RD, LYON"             , 86ABCDE4697F1Z9
+CUST-2013  , Priyank   , Smith    , ClearSight SARL, priyanka.smith@example.com, +91-8224611603, "571, rue victor hugo, delhi"    , 
+CUST-3016  , Noa       , Dubois   , ClearSight SARL, @nouser.com               ,               , "792 RUE LAFAYETTE, PARIS"       , 
+CUST-1003  , Luq       , Doe      , SunStyle Co    , luq.doe@example.com       , N/A           , "822, Rue Victor Hugo, bengaluru", 
+CUST-1035  , Marie     , Smith    , VisionHub      , marie.smith@example.com   , +91-7084386400, "842, MG Road, Paris"            , 
+CUST-2035  , Mari      , Smith    , Urban Optics   , marie.smith@example.com   ,               , "842, mg road, paris"            , 
+CUST-1005  , Rahul     , Aiyer    , VisionHub      , rahul.aiyer@example.com   ,               , "657, Ring Rd, Lyon"             , 52ABCDE1452F1Z2
+CUST-2011  , Priyank   , Leroy    , OptiWorld      , priyanka.leroy@example.com, +33 313814138 , "26, mg road, mumbai"            , 
+CUST-1030  , Sarah     , Dubois   , SunStyle Co    , sarah.dubois@example.com  , N/A           , "459, MG Road, delhi"            , 
+CUST-1007  , Noah      , Smyth    , OptiWorld      , noah.smyth@example.com    , N/A           , "2, Rue Victor Hugo, Bengaluru"  , 65ABCDE2146F1Z6
+CUST-1009  , Luc       , Leroy    , ClearSight SARL, luc.leroy@example.com     ,               , "416, MG Road, bengaluru"        , 46ABCDE4443F1Z7
+CUST-1000  , Marie     , Iyer     , SunStyle Co    , marie.iyer@example.com    , +33 381272327 , "760, Ring Rd, Lyon"             , 
+CUST-1017  , Amith     , Guptha   , BrightEyes Ltd , amith.guptha@example.com  , N/A           , "399, MG Road, lyon"             , 58ABCDE8814F1Z1
+CUST-2015  , Rahu      , Iyar     , Urban Optics   , rahul.iyer@example.com    ,               , "282, RING RD, DELHI"            , 46ABCDE4841F1Z5
+CUST-1024  , Jaine     , DuBois   , VisionHub      , jaine.dubois@example.com  , N/A           , "407, Rue Victor Hugo, delhi"    , 85ABCDE4978F1Z2
+CUST-1026  , Luq       , Aiyer    , BrightEyes Ltd , luq.aiyer@example.com     ,               , "651, Ring Rd, MUMBAI"           , 65ABCDE3885F1Z9
+CUST-2014  , Sar       , DuBois   , ClearSight SARL, sara.dubois@example.com   ,               , "851, RING RD, MUMBAI"           , 
+CUST-1020  , Noah      , DuBois   , ClearSight SARL, noah.dubois@example.com   , N/A           , "139, Ring Rd, MUMBAI"           , 16ABCDE5262F1Z7
+CUST-1013  , Priyanka  , Smith    , ClearSight SARL, priyanka.smith@example.com, +91-8224611603, "571, Rue Victor Hugo, delhi"    , 68ABCDE3184F1Z8
+CUST-1015  , Rahul     , Iyer     , Urban Optics   , rahul.iyer@example.com    , +33 772966010 , "282, Ring Rd, delhi"            , 46ABCDE4841F1Z5
+CUST-1010  , Sara      , Guptha   , BrightEyes Ltd , sara.guptha@example.com   , N/A           , "813, Rue Victor Hugo, delhi"    , 
+CUST-1019  , Marie     , Leroy    , ClearSight SARL, marie.leroy@example.com   , +33 534131719 , "861, Ring Rd, MUMBAI"           , 89ABCDE9751F1Z1
+CUST-1006  , Aneel     , DuBois   , OptiWorld      , aneel.dubois@example.com  , N/A           , "354, Market St, Paris"          , 87ABCDE9379F1Z2
+CUST-1001  , Anil      , Dubois   , VisionHub      , anil.dubois@example.com   , +33 496442646 , "441, Rue Victor Hugo, Delhi"    , 49ABCDE6974F1Z1
+CUST-1008  , Jaine     , LeRoy    , OptiWorld      , jaine.leroy@example.com   , N/A           , "335, Ring Rd, bengaluru"        , 80ABCDE3085F1Z4
+CUST-2000  , Mari      , Iyer     , Urban Optics   , marie.iyer@example.com    ,               , "760, ring rd, lyon"             , 
+CUST-1016  , Marie     , Dubois   , VisionHub      , marie.dubois@example.com  , +33 261953189 , "393, Rue Victor Hugo, Mumbai"   , 18ABCDE7797F1Z7
+CUST-1021  , Priya     , Guptha   , OptiWorld      , priya.guptha@example.com  ,               , "771, Ring Rd, bengaluru"        , 
+CUST-3012  , Luq       , Doe      , SunStyle Co    , john@@gmail.com           , N/A           , "511 boulevard, lyon"            , 66ABCDE1845F1Z4
+CUST-1012  , Noah      , Smyth    , ClearSight SARL, noah.smyth@example.com    , N/A           , "410, Rue Victor Hugo, MUMBAI"   , 93ABCDE1090F1Z2
+CUST-2019  , Marie     , Laroy    , Urban Optics   , marie.leroy@example.com   ,               , "861, RING RD, MUMBAI"           , 
+CUST-1036  , Anil      , Iyer     , Urban Optics   , anil.iyer@example.com     , +33 191462297 , "122, Ring Rd, lyon"             , 86ABCDE4697F1Z9
+CUST-3015  , Rhaul     , Dubois   , ClearSight SARL, jane@                     , N/A           , "855 market road, delhi"         , 
+CUST-1023  , Anil      , Guptha   , ClearSight SARL, anil.guptha@example.com   , +33 705557720 , "477, Market St, Bengaluru"      , 31ABCDE2876F1Z3
+CUST-1027  , Noa       , Iyer     , Urban Optics   , noa.iyer@example.com      , N/A           , "447, Market St, Bengaluru"      , 41ABCDE2419F1Z5
+CUST-1004  , Sarah     , Smyth    , SunStyle Co    , sarah.smyth@example.com   ,               , "313, Rue Victor Hugo, Mumbai"   , 13ABCDE4164F1Z7
+CUST-1002  , Priya     , Leroy    , SunStyle Co    , priya.leroy@example.com   ,               , "799, Ring Rd, lyon"             , 
+CUST-1029  , Marié     , Iyer     , OptiWorld      , marié.iyer@example.com    ,               , "570, MG Road, Lyon"             , 34ABCDE2402F1Z4
+CUST-1037  , Sara      , Guptha   , OptiWorld      , sara.guptha@example.com   , N/A           , "313, MG Road, lyon"             , 22ABCDE4404F1Z4
+CUST-1032  , Rahul     , Smyth    , VisionHub      , rahul.smyth@example.com   ,               , "123, Rue Victor Hugo, Mumbai"   , 37ABCDE8933F1Z5
+CUST-1022  , Marié     , Smyth    , ClearSight SARL, marié.smyth@example.com   , +91-6294713656, "773, MG Road, Mumbai"           , 

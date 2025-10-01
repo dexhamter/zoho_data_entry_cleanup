@@ -1,0 +1,56 @@
+old_sku,new_sku,any_change,change_type,name_change,category_change,unit_change,selling_price_change
+SG-1034,SG-1034,0,unchanged,,,,
+SG-1016,SG-1016,0,unchanged,,,,Selling price changed: USD 86.50 → 86.50
+SG-1036,SG-1036,0,unchanged,,,,
+SG-1044,SG-1044,0,unchanged,,,,Selling price changed: USD 75.81 → 75.81
+SG-1009,SG-1009,0,unchanged,,,,Selling price changed: $181.40 → 181.40
+SG-1010,SG-1010,0,unchanged,,,,
+SG-1019,SG-1019,0,unchanged,,,,Selling price changed: $83.44 → 83.44
+SG-1011,SG-1011,0,unchanged,,,,
+SG-1005,SG-1005,0,unchanged,,,,Selling price changed: USD 51.66 → 51.66
+SG-1033,SG-1033,0,unchanged,,,,Selling price changed: USD 237.99 → 237.99
+SG-1013,SG-1013,1,updated,Name changed; [NULL] → Variant v2,Category changed: Sunglasses → Lenses,Unit changed: piece → pcs,
+SG-1014,SG-1014,1,updated,,,Unit changed: piece → pcs,Selling price changed: USD 57.73 → 57.73
+SG-1015,SG-1015,1,updated,,Category changed: sunglass → Sunglasses,Unit changed: piece → pcs,
+SG-1017,SG-1017,1,updated,,Category changed: Accesories → Accessories,Unit changed: piece → pcs,Selling price changed: €138 → 138
+SG-1018,SG-1018,1,updated,,Category changed: sunglass → Sunglasses,,Selling price changed: $116.51 → 116.51
+SG-1020,SG-1020,1,updated,,Category changed: accessories → Accessories,Unit changed: piece → pcs,
+SG-1021,SG-1021,1,updated,Name changed; Square Frame 368 → Square Frame 368 v2,Category changed: Lens → Lenses,,Selling price changed: USD 47.78 → 47.78
+SG-1021,SG-1021,1,updated,,,Unit changed: piece → pcs,Selling price changed: USD 47.78 → 47.78
+SG-1022,SG-1022,1,updated,,,Unit changed: piece → pcs,
+SG-1023,SG-1023,1,updated,,Category changed: Sunglases → Sunglasses,Unit changed: piece → pcs,
+SG-1024,SG-1024,1,updated,,Category changed: Lens → Lenses,Unit changed: piece → pcs,
+SG-1025,SG-1025,1,updated,,,Unit changed: piece → pcs,Selling price changed: $199.52 → 199.52
+SG-1026,SG-1026,1,updated,,Category changed: Lens → Lenses,Unit changed: piece → pcs,Selling price changed: $61.92 → 61.92
+SG-1027,SG-1027,1,updated,,,Unit changed: nos → pcs,Selling price changed: USD 135.85 → 135.85
+SG-1028,SG-1028,1,updated,,,Unit changed: nos → pcs,
+SG-1029,SG-1029,1,updated,,Category changed: sunglass → Sunglasses,Unit changed: nos → pcs,
+SG-1030,SG-1030,1,updated,,Category changed: sunglass → Sunglasses,Unit changed: nos → pcs,Selling price changed: USD 157.77 → 157.77
+SG-1031,SG-1031,1,updated,,,Unit changed: nos → pcs,Selling price changed: USD 55.07 → 55.07
+SG-1032,SG-1032,1,updated,,Category changed: Accesories → Accessories,Unit changed: piece → pcs,
+SG-1035,SG-1035,1,updated,,Category changed: Lens → Lenses,Unit changed: piece → pcs,Selling price changed: €205 → 205
+SG-1037,SG-1037,1,updated,,Category changed: sunglass → Sunglasses,,
+SG-1038,SG-1038,1,updated,Name changed; Steampunk Gear 364 → Steampunk Gear 364 v2,Category changed: Sunglasses → Accessories,Unit changed: nos → pcs,
+SG-1038,SG-1038,1,updated,,Category changed: accessories → Accessories,Unit changed: nos → pcs,
+SG-1039,SG-1039,1,updated,,,Unit changed: nos → pcs,
+SG-1040,SG-1040,1,updated,,Category changed: Accesories → Accessories,Unit changed: nos → pcs,Selling price changed: €44 → 44
+SG-1041,SG-1041,1,updated,,Category changed: sunglass → Sunglasses,,Selling price changed: €131 → 131
+SG-1042,SG-1042,1,updated,,,Unit changed: nos → pcs,
+SG-1043,SG-1043,1,updated,Name changed; Oversized Glam 168 v2 → Oversized Glam 168,Category changed: Sunglasses → Accessories,,Selling price changed: €229 → 229
+SG-1043,SG-1043,1,updated,,,Unit changed: piece → pcs,Selling price changed: €229 → 229
+SG-1045,SG-1045,1,updated,,Category changed: Lens → Lenses,,Selling price changed: $170.69 → 170.69
+SG-1045,SG-1045,1,updated,Name changed; Rimless Light 948 v2 → Rimless Light 948,Category changed: Sunglasses → Lenses,,Selling price changed: $170.69 → 170.69
+SG-1046,SG-1046,1,updated,,Category changed: Sunglases → Sunglasses,Unit changed: nos → pcs,Selling price changed: USD 88.25 → 88.25
+SG-1047,SG-1047,1,updated,,,Unit changed: piece → pcs,
+SG-1048,SG-1048,1,updated,,Category changed: Sunglases → Sunglasses,Unit changed: nos → pcs,Selling price changed: €143 → 143
+SG-1000,SG-1000,1,updated,,Category changed: Accesories → Accessories,Unit changed: piece → pcs,
+SG-1049,SG-1049,1,updated,,Category changed: accessories → Accessories,Unit changed: nos → pcs,
+SG-1001,SG-1001,1,updated,,Category changed: Lens → Lenses,,Selling price changed: €238 → 238
+SG-1002,SG-1002,1,updated,,Category changed: Lens → Lenses,,Selling price changed: $187.02 → 187.02
+SG-1003,SG-1003,1,updated,,Category changed: sunglass → Sunglasses,Unit changed: piece → pcs,Selling price changed: USD 155.68 → 155.68
+SG-1004,SG-1004,1,updated,,,Unit changed: nos → pcs,Selling price changed: USD 51.66 → 51.66
+SG-1006,SG-1006,1,updated,,Category changed: sunglass → Sunglasses,,Selling price changed: $28.65 → 28.65
+SG-1007,SG-1007,1,updated,,Category changed: Accesories → Accessories,Unit changed: nos → pcs,Selling price changed: €219 → 219
+SG-1008,SG-1008,1,updated,,,Unit changed: nos → pcs,Selling price changed: $156.26 → 156.26
+SG-1012,SG-1012,1,updated,,Category changed: sunglass → Sunglasses,,Selling price changed: €211 → 211
+SG-1013,SG-1013,1,updated,,Category changed: Lens → Lenses,Unit changed: piece → pcs,

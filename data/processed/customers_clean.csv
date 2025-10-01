@@ -1,0 +1,39 @@
+customer_id,first_name,last_name,company,email,phone,gstin,billing_address,is_valid_email,rn
+CUST-3016,Noa,Dubois,Clearsight Sarl,@nouser.com,,,"792 RUE LAFAYETTE, PARIS",f,1
+CUST-1017,Amith,Guptha,Brighteyes Ltd,amith.guptha@example.com,,58ABCDE8814F1Z1,"399, MG Road, lyon",t,1
+CUST-1006,Aneel,Dubois,Optiworld,aneel.dubois@example.com,,87ABCDE9379F1Z2,"354, Market St, Paris",t,1
+CUST-1001,Anil,Dubois,Visionhub,anil.dubois@example.com,+33496442646,49ABCDE6974F1Z1,"441, Rue Victor Hugo, Delhi",t,1
+CUST-1023,Anil,Guptha,Clearsight Sarl,anil.guptha@example.com,+33705557720,31ABCDE2876F1Z3,"477, Market St, Bengaluru",t,1
+CUST-1036,Anil,Iyer,Urban Optics,anil.iyer@example.com,+33191462297,86ABCDE4697F1Z9,"122, Ring Rd, lyon",t,1
+CUST-1033,Jaine,Aiyer,Sunstyle Co,jaine.aiyer@example.com,,,"184, Market St, Delhi",t,1
+CUST-1024,Jaine,Dubois,Visionhub,jaine.dubois@example.com,,85ABCDE4978F1Z2,"407, Rue Victor Hugo, delhi",t,1
+CUST-1008,Jaine,Leroy,Optiworld,jaine.leroy@example.com,,80ABCDE3085F1Z4,"335, Ring Rd, bengaluru",t,1
+CUST-3015,Rhaul,Dubois,Clearsight Sarl,jane@,,,"855 market road, delhi",f,1
+CUST-3012,Luq,Doe,Sunstyle Co,john@@gmail.com,,66ABCDE1845F1Z4,"511 boulevard, lyon",f,1
+CUST-1034,Jon,Dubois,Optiworld,jon.dubois@example.com,,46ABCDE8690F1Z8,"106, MG Road, lyon",t,1
+CUST-1009,Luc,Leroy,Clearsight Sarl,luc.leroy@example.com,,46ABCDE4443F1Z7,"416, MG Road, bengaluru",t,1
+CUST-1026,Luq,Aiyer,Brighteyes Ltd,luq.aiyer@example.com,,65ABCDE3885F1Z9,"651, Ring Rd, MUMBAI",t,1
+CUST-1003,Luq,Doe,Sunstyle Co,luq.doe@example.com,,,"822, Rue Victor Hugo, bengaluru",t,1
+CUST-1016,Marie,Dubois,Visionhub,marie.dubois@example.com,+33261953189,18ABCDE7797F1Z7,"393, Rue Victor Hugo, Mumbai",t,1
+CUST-1000,Marie,Iyer,Sunstyle Co,marie.iyer@example.com,+33381272327,,"760, Ring Rd, Lyon",t,1
+CUST-1029,Marié,Iyer,Optiworld,marié.iyer@example.com,,34ABCDE2402F1Z4,"570, MG Road, Lyon",f,1
+CUST-1019,Marie,Leroy,Clearsight Sarl,marie.leroy@example.com,+33534131719,89ABCDE9751F1Z1,"861, Ring Rd, MUMBAI",t,1
+CUST-1035,Marie,Smith,Visionhub,marie.smith@example.com,+917084386400,,"842, MG Road, Paris",t,1
+CUST-1022,Marié,Smyth,Clearsight Sarl,marié.smyth@example.com,+916294713656,,"773, MG Road, Mumbai",f,1
+CUST-3014,Amith,Doe,Urban Optics,no-at-symbol.com,,69ABCDE2924F1Z3,"231 market road, delhi",f,1
+CUST-1025,Noa,Iyer,Visionhub,noa.iyer@example.com,+919419769846,,"356, Ring Rd, Bengaluru",t,1
+CUST-1020,Noah,Dubois,Clearsight Sarl,noah.dubois@example.com,,16ABCDE5262F1Z7,"139, Ring Rd, MUMBAI",t,1
+CUST-1007,Noah,Smyth,Optiworld,noah.smyth@example.com,,65ABCDE2146F1Z6,"2, Rue Victor Hugo, Bengaluru",t,1
+CUST-1021,Priya,Guptha,Optiworld,priya.guptha@example.com,,,"771, Ring Rd, bengaluru",t,1
+CUST-1002,Priya,Leroy,Sunstyle Co,priya.leroy@example.com,,,"799, Ring Rd, lyon",t,1
+CUST-1011,Priyanka,Leroy,Optiworld,priyanka.leroy@example.com,+33313814138,70ABCDE2193F1Z8,"26, MG Road, Mumbai",t,1
+CUST-1013,Priyanka,Smith,Clearsight Sarl,priyanka.smith@example.com,+918224611603,68ABCDE3184F1Z8,"571, Rue Victor Hugo, delhi",t,1
+CUST-1005,Rahul,Aiyer,Visionhub,rahul.aiyer@example.com,,52ABCDE1452F1Z2,"657, Ring Rd, Lyon",t,1
+CUST-1015,Rahul,Iyer,Urban Optics,rahul.iyer@example.com,+33772966010,46ABCDE4841F1Z5,"282, Ring Rd, delhi",t,1
+CUST-1032,Rahul,Smyth,Visionhub,rahul.smyth@example.com,,37ABCDE8933F1Z5,"123, Rue Victor Hugo, Mumbai",t,1
+CUST-1018,Rhaul,Iyer,Brighteyes Ltd,rhaul.iyer@example.com,+33549920675,65ABCDE8956F1Z1,"500, Rue Victor Hugo, bengaluru",t,1
+CUST-1031,Rhaul,Leroy,Urban Optics,rhaul.leroy@example.com,,99ABCDE8434F1Z5,"436, Market St, Bengaluru",t,1
+CUST-2014,Sar,Dubois,Clearsight Sarl,sara.dubois@example.com,,,"851, RING RD, MUMBAI",t,1
+CUST-1010,Sara,Guptha,Brighteyes Ltd,sara.guptha@example.com,,,"813, Rue Victor Hugo, delhi",t,1
+CUST-1030,Sarah,Dubois,Sunstyle Co,sarah.dubois@example.com,,,"459, MG Road, delhi",t,1
+CUST-1004,Sarah,Smyth,Sunstyle Co,sarah.smyth@example.com,,13ABCDE4164F1Z7,"313, Rue Victor Hugo, Mumbai",t,1
