@@ -110,4 +110,4 @@ Raw CSVs (Customers, Products, Sales Orders)
 
 ## 👀 Sample Screenshot
 
-![[docs/change_log.png]]
+![Change Log Screenshot](docs/change_log.png)
